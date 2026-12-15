@@ -14,7 +14,7 @@
 /* @DATA:MAJ */
 var MAJ={tiers:["30/11/2026","brawltime.ninja (vote communautaire)"],
          cartes:["24/08/2026","topbrawl.com"],
-         matchups:["07/12/2026","brawlcalculator.com"],
+         matchups:["15/12/2026","brawlcalculator.com"],
          synergie:null},SAISON=52;
 /* @END:MAJ */
 
